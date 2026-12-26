@@ -8,7 +8,13 @@ const themealdbRoutes = require('./routes/themealdb');
 
 const app = express();
 
-app.use(cors());
+const allowedOrigins = process.env.CLIENT_URL
+  ? process.env.CLIENT_URL.split(',').map((item) => item.trim()).filter(Boolean)
+  : null;
+
+app.use(cors({
+  origin: allowedOrigins || true
+}));
 app.use(express.json());
 
 app.get('/api/health', (req, res) => {
