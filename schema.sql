@@ -50,3 +50,8 @@ INSERT INTO recipes (title, description, category, cost_per_serving) VALUES
 ('Pasta Marinara', 'Pasta tossed in a tomato, garlic and basil sauce.', 'Main', 1.60),
 ('Grilled Chicken and Rice', 'Grilled chicken breast served with rice and vegetables.', 'Main', 3.00),
 ('Vegetable Stir Fry', 'Seasonal vegetables stir-fried with soy sauce and garlic.', 'Main', 1.70);
+
+INSERT INTO users (name, email, password_hash, role) VALUES
+('Admin', 'admin@mealplan.local', '$2b$10$O8IIByFtzEyWpDNB9uvn6eJeweTWFUth3tqdlkjYcVXvL017nQRQe', 'admin'),
+('Shopper', 'shopper@mealplan.local', '$2b$10$WdWfpuctrr1Jhhi4BuA3WePOykk0FoqQoDTYAbHnPqxUjj6Y5qnqa', 'shopper')
+ON CONFLICT (email) DO NOTHING;
