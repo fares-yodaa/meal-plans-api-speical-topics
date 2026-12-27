@@ -2,6 +2,17 @@
 
 Express and PostgreSQL REST API for the Meal Plan budget app. Shoppers browse recipes and build meal plans within a set budget in JOD, and admins manage recipes and users.
 
+## Live Demo
+
+- Website: https://meal-plans-web-special-topics.vercel.app
+- API: https://meal-plans-api-speical-topics.vercel.app
+
+Shopper demo login:
+- Email: `shopper@mealplan.local`
+- Password: `Shopper123!`
+
+The admin login is shared with the instructor privately.
+
 ## Features
 
 - User registration, sign-in, current user lookup, and name editing using bcrypt and JWT
@@ -65,7 +76,7 @@ Express and PostgreSQL REST API for the Meal Plan budget app. Shoppers browse re
 - `GET /api/plans` — List the signed-in user's meal plans with totals
 - `POST /api/plans` — Create a meal plan with name, budget, and number of people
 - `GET /api/plans/:id` — Get one meal plan and its meals (owner only)
-- `PATCH /api/plans/:id` — Rename a meal plan (owner only)
+- `PUT /api/plans/:id` — Rename a meal plan (owner only)
 - `DELETE /api/plans/:id` — Delete a meal plan (owner only)
 - `POST /api/plans/:id/meals` — Add a recipe to a day (owner only; refuses if total exceeds budget)
 - `DELETE /api/plans/:id/meals/:mealId` — Remove a recipe from a plan (owner only)
