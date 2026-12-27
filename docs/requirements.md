@@ -1,20 +1,24 @@
-# Meal Plan App v1 - Requirements
+# EatEase v1 - Requirements
 
-Figma: https://www.figma.com/design/jIpFjX8xGu3AqhbSZloinm
+Figma: https://www.figma.com/design/vZJE0jOBbf1SnwFs6dVNwh/EatEase
+
+Design: the app is called EatEase. The new design uses one accent colour, green #15803D, and the Inter font.
 
 Instructor approval date: [to be added]
 
 ## User Requirements (P3)
 
-1. A visitor can register for an account with a name, email and password. Every new account is a shopper account.
-2. A user can sign in, sign out and edit their name using a small form opened from the header.
-3. A shopper can browse recipes and search for recipes, and can see each recipe's cost per serving in JOD.
-4. A shopper can create a meal plan with a name, a budget in JOD and a number of people, view their plans, and rename or delete a plan.
-5. A shopper can add recipes to a plan by day and remove them. The plan shows the total cost, calculated as the sum of each meal's cost per serving multiplied by the number of people, compared with the budget.
-6. A shopper cannot add a recipe that takes the plan over budget and sees a clear message explaining why. A shopper can only open and change their own plans.
-7. An admin can add, edit and delete recipes using one form for adding and editing. An admin cannot delete a recipe that is used in a meal plan.
-8. An admin can search TheMealDB and use a search result to fill in the recipe form, then enter the cost per serving.
-9. An admin can view the list of users and delete users.
+1. A visitor can see the Home page (/), which explains what the app does, shows three steps (set a budget, pick meals, stay within it) and three recipes, and has Get started and Sign in buttons. A visitor who is already signed in is sent to the dashboard.
+2. A visitor can register for an account with a name, email and password. Every new account is a shopper account.
+3. A user can sign in, sign out and edit their name using a small form opened from the header.
+4. A shopper can browse recipes and search for recipes, and can see each recipe's cost per serving in JOD.
+5. A shopper can create a meal plan with a name, a budget in JOD and a number of people, view their plans, and rename or delete a plan.
+6. A shopper can add recipes to a plan by day and remove them. The plan shows the total cost, calculated as the sum of each meal's cost per serving multiplied by the number of people, compared with the budget.
+7. A shopper cannot add a recipe that takes the plan over budget and sees a clear message explaining why. A shopper can only open and change their own plans.
+8. An admin can add, edit and delete recipes using one form for adding and editing. An admin cannot delete a recipe that is used in a meal plan.
+9. An admin can search TheMealDB and use a search result to fill in the recipe form, then enter the cost per serving.
+10. An admin can view the list of users and delete users.
+11. After signing in, a user lands on the Dashboard (/dashboard). A shopper sees a greeting, a New plan button, the latest plan with a bar showing cost against budget, and their other plans or a friendly message if there are none. An admin sees the number of users and recipes, with links to manage them.
 
 ## System Requirements
 
@@ -43,10 +47,12 @@ Instructor approval date: [to be added]
 
 ## Screens
 
-1. Sign In
-2. Register
-3. Recipes, including the Edit Name form opened from the header
-4. Recipe Form, for adding and editing a recipe
-5. My Plans
-6. One Plan
-7. Users
+1. Home (/)
+2. Sign In
+3. Register
+4. Dashboard (/dashboard)
+5. Recipes, including the Edit Name form opened from the header
+6. Recipe Form, for adding and editing a recipe
+7. My Plans
+8. One Plan
+9. Users
