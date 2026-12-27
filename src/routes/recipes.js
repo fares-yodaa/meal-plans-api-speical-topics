@@ -25,6 +25,9 @@ function validateRecipe(req, res, next) {
   if (typeof cost_per_serving !== 'number' || !Number.isFinite(cost_per_serving) || cost_per_serving < 0 || cost_per_serving > 99999999.99) {
     return res.status(400).json({ message: 'Cost per serving must be a number between 0 and 99999999.99.' });
   }
+  if (!/^\d+(\.\d{1,2})?$/.test(String(cost_per_serving).trim())) {
+    return res.status(400).json({ error: 'Cost per serving can have at most two decimal places' });
+  }
   for (const field of [description, category, image_url]) {
     if (field != null && typeof field !== 'string') {
       return res.status(400).json({ message: 'Description, category and image URL must be text.' });
